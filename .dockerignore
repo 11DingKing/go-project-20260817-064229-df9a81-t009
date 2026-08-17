@@ -1,0 +1,6 @@
+# Exclude build artifacts and dev files from the Docker context.
+*.md
+Makefile
+out/
+*.json
+.autoshift-*
